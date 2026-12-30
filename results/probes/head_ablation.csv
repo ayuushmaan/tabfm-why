@@ -1,0 +1,9 @@
+sweep,dataset,model,seed,n_train,n_test,block,head,side,control,acc,acc_range,opel_recall,saab_recall,bus_van,note
+head_ablation_12x8,vehicle,tabicl,0,761,85,,,,no_op,0.871,,,,,base accuracy; no-op control reproduces exactly
+head_ablation_12x8,vehicle,tabicl,0,761,85,11,1,both,ablated,0.741,,0.333,,untouched,opel/saab verdict localizes to final block
+head_ablation_12x8,vehicle,tabicl,0,761,85,11,4,both,ablated,,,,0.409,,saab recall reported; overall accuracy not preserved in card
+head_ablation_12x8,vehicle,tabicl,0,761,85,11,3,both,ablated,,0.788-0.800,,,,,card reports range for L11 heads 3/5/7; individual values not preserved
+head_ablation_12x8,vehicle,tabicl,0,761,85,11,5,both,ablated,,0.788-0.800,,,,,card reports range for L11 heads 3/5/7; individual values not preserved
+head_ablation_12x8,vehicle,tabicl,0,761,85,11,7,both,ablated,,0.788-0.800,,,,,card reports range for L11 heads 3/5/7; individual values not preserved
+row_split_L11H1,vehicle,tabicl,0,761,85,11,1,train_only,ablated,0.765,,0.333,,,zeroing train-side only collapses opel
+row_split_L11H1,vehicle,tabicl,0,761,85,11,1,test_only,ablated,0.765,,0.333,,,zeroing test-side only collapses opel

@@ -167,6 +167,8 @@ kNN distance uniform ≈1.7 (never far-from-data). Counts differ: TabPFN 13, Tab
 TabDPT 23, LimiX 29, Mitra 26, XGBoost 40 of 170. Margins diverge: XGBoost errs at 0.68
 (overconfident — the ECE echo), LimiX hesitantly at 0.16, TabPFN 0.45. Contrast: winner
 diffuse, loser sharp — work in opposite stages; all fail in the same place.
+Raw ablation measurements: `results/probes/head_ablation.csv` (the full 96-cell MOLAB
+sweep was not preserved in the repo; only the reported values are transcribed).
 
 ## 6. Interventions (1/5 pass nothing; all scored)
 
